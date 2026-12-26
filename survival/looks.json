@@ -1,0 +1,301 @@
+{
+ "o_yellow": {
+  "color": [
+   0.4,
+   0.205,
+   0.026
+  ],
+  "wear": 0.13,
+  "rough": 0.5,
+  "grime": 0.6,
+  "streak": 0.65,
+  "bare": false,
+  "tread": 0.0
+ },
+ "o_steel": {
+  "color": [
+   0.105,
+   0.11,
+   0.115
+  ],
+  "wear": 0.16,
+  "rough": 0.5,
+  "grime": 0.5,
+  "streak": 0.5,
+  "bare": false,
+  "tread": 0.0
+ },
+ "o_deck": {
+  "color": [
+   0.062,
+   0.066,
+   0.07
+  ],
+  "wear": 0.34,
+  "rough": 0.55,
+  "grime": 0.6,
+  "streak": 0,
+  "bare": false,
+  "tread": 0.55
+ },
+ "o_dark": {
+  "color": [
+   0.032,
+   0.034,
+   0.037
+  ],
+  "wear": 0.1,
+  "rough": 0.5,
+  "grime": 0.4,
+  "streak": 0.3,
+  "bare": false,
+  "tread": 0.0
+ },
+ "o_teal": {
+  "color": [
+   0.042,
+   0.098,
+   0.1
+  ],
+  "wear": 0.15,
+  "rough": 0.5,
+  "grime": 0.6,
+  "streak": 0.75,
+  "bare": false,
+  "tread": 0.0
+ },
+ "o_brick": {
+  "color": [
+   0.185,
+   0.055,
+   0.028
+  ],
+  "wear": 0.17,
+  "rough": 0.55,
+  "grime": 0.6,
+  "streak": 0.75,
+  "bare": false,
+  "tread": 0.0
+ },
+ "o_grey": {
+  "color": [
+   0.2,
+   0.205,
+   0.205
+  ],
+  "wear": 0.13,
+  "rough": 0.5,
+  "grime": 0.6,
+  "streak": 0.75,
+  "bare": false,
+  "tread": 0.0
+ },
+ "o_shed": {
+  "color": [
+   0.16,
+   0.12,
+   0.07
+  ],
+  "wear": 0.15,
+  "rough": 0.55,
+  "grime": 0.5,
+  "streak": 0.5,
+  "bare": false,
+  "tread": 0.0
+ },
+ "o_inner": {
+  "color": [
+   0.27,
+   0.27,
+   0.25
+  ],
+  "wear": 0.045,
+  "rough": 0.6,
+  "grime": 0.45,
+  "streak": 0.45,
+  "bare": false,
+  "tread": 0.0
+ },
+ "o_silo": {
+  "color": [
+   0.33,
+   0.335,
+   0.33
+  ],
+  "wear": 0.1,
+  "rough": 0.45,
+  "grime": 0.55,
+  "streak": 0.8,
+  "bare": false,
+  "tread": 0.0
+ },
+ "o_armor": {
+  "color": [
+   0.118,
+   0.123,
+   0.127
+  ],
+  "wear": 0.13,
+  "rough": 0.52,
+  "grime": 0.6,
+  "streak": 0.6,
+  "bare": false,
+  "tread": 0.0
+ },
+ "o_armor2": {
+  "color": [
+   0.078,
+   0.082,
+   0.087
+  ],
+  "wear": 0.15,
+  "rough": 0.5,
+  "grime": 0.55,
+  "streak": 0.55,
+  "bare": false,
+  "tread": 0.0
+ },
+ "o_plate": {
+  "color": [
+   0.165,
+   0.168,
+   0.166
+  ],
+  "wear": 0.17,
+  "rough": 0.55,
+  "grime": 0.65,
+  "streak": 0.75,
+  "bare": false,
+  "tread": 0.0
+ },
+ "o_edge": {
+  "color": [
+   0.118,
+   0.123,
+   0.127
+  ],
+  "wear": 0.5,
+  "rough": 0.5,
+  "grime": 0.5,
+  "streak": 0.4,
+  "bare": false,
+  "tread": 0.0
+ },
+ "o_white": {
+  "color": [
+   0.44,
+   0.435,
+   0.41
+  ],
+  "wear": 0.07,
+  "rough": 0.55,
+  "grime": 0.6,
+  "streak": 0.2,
+  "bare": false,
+  "tread": 0.0
+ },
+ "o_copper": {
+  "color": [
+   0.23,
+   0.085,
+   0.045
+  ],
+  "wear": 0,
+  "rough": 0.4,
+  "grime": 0.7,
+  "streak": 0.3,
+  "bare": false,
+  "tread": 0.0
+ },
+ "o_black": {
+  "color": [
+   0.017,
+   0.017,
+   0.018
+  ],
+  "wear": 0.05,
+  "rough": 0.65,
+  "grime": 0.4,
+  "streak": 0.2,
+  "bare": false,
+  "tread": 0.0
+ },
+ "o_yellow_edge": {
+  "color": [
+   0.4,
+   0.205,
+   0.026
+  ],
+  "wear": 0.42,
+  "rough": 0.5,
+  "grime": 0.5,
+  "streak": 0.35,
+  "bare": false,
+  "tread": 0.0
+ },
+ "o_teal_edge": {
+  "color": [
+   0.042,
+   0.098,
+   0.1
+  ],
+  "wear": 0.42,
+  "rough": 0.5,
+  "grime": 0.5,
+  "streak": 0.35,
+  "bare": false,
+  "tread": 0.0
+ },
+ "o_brick_edge": {
+  "color": [
+   0.185,
+   0.055,
+   0.028
+  ],
+  "wear": 0.42,
+  "rough": 0.5,
+  "grime": 0.5,
+  "streak": 0.35,
+  "bare": false,
+  "tread": 0.0
+ },
+ "o_grey_edge": {
+  "color": [
+   0.2,
+   0.205,
+   0.205
+  ],
+  "wear": 0.42,
+  "rough": 0.5,
+  "grime": 0.5,
+  "streak": 0.35,
+  "bare": false,
+  "tread": 0.0
+ },
+ "o_armor2_edge": {
+  "color": [
+   0.078,
+   0.082,
+   0.087
+  ],
+  "wear": 0.42,
+  "rough": 0.5,
+  "grime": 0.5,
+  "streak": 0.35,
+  "bare": false,
+  "tread": 0.0
+ },
+ "o_plate_edge": {
+  "color": [
+   0.165,
+   0.168,
+   0.166
+  ],
+  "wear": 0.42,
+  "rough": 0.5,
+  "grime": 0.5,
+  "streak": 0.35,
+  "bare": false,
+  "tread": 0.0
+ }
+}
